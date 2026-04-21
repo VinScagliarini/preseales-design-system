@@ -1,0 +1,809 @@
+{
+  "layout_name": "content-5-rows-icons",
+  "source_slide": 23,
+  "pptx_layout": "2_BASE GRIGIO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 2.69,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "SECTION TITLE",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 10",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 0.53,
+      "width_cm": 2.08,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "PAGE TITLE",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Group 10",
+      "type": "GROUP (6)",
+      "left_cm": 25.23,
+      "top_cm": 3.62,
+      "width_cm": 6.8,
+      "height_cm": 0.97
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 2.83,
+      "width_cm": 20.76,
+      "height_cm": 1.39,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.07,
+      "top_cm": 5.91,
+      "width_cm": 20.76,
+      "height_cm": 1.39,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 8.98,
+      "width_cm": 20.76,
+      "height_cm": 1.39,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.07,
+      "top_cm": 12.06,
+      "width_cm": 20.76,
+      "height_cm": 1.39,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 15.13,
+      "width_cm": 20.76,
+      "height_cm": 1.39,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": true
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Elemento grafico 14",
+      "type": "PICTURE (13)",
+      "left_cm": 3.61,
+      "top_cm": 14.64,
+      "width_cm": 2.39,
+      "height_cm": 2.39
+    },
+    {
+      "name": "Elemento grafico 15",
+      "type": "PICTURE (13)",
+      "left_cm": 3.39,
+      "top_cm": 11.51,
+      "width_cm": 2.39,
+      "height_cm": 2.39
+    },
+    {
+      "name": "Elemento grafico 16",
+      "type": "PICTURE (13)",
+      "left_cm": 3.39,
+      "top_cm": 8.58,
+      "width_cm": 2.39,
+      "height_cm": 2.39
+    },
+    {
+      "name": "Elemento grafico 17",
+      "type": "PICTURE (13)",
+      "left_cm": 3.3,
+      "top_cm": 5.41,
+      "width_cm": 2.39,
+      "height_cm": 2.39
+    },
+    {
+      "name": "Elemento grafico 18",
+      "type": "PICTURE (13)",
+      "left_cm": 3.39,
+      "top_cm": 2.46,
+      "width_cm": 2.18,
+      "height_cm": 2.18
+    },
+    {
+      "name": "Group 10",
+      "type": "GROUP (6)",
+      "left_cm": 21.86,
+      "top_cm": 17.66,
+      "width_cm": 6.84,
+      "height_cm": 0.97
+    }
+  ]
+}

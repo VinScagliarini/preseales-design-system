@@ -1,0 +1,1160 @@
+{
+  "layout_name": "timing-gantt",
+  "source_slide": 42,
+  "pptx_layout": "BASE NERO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "CasellaDiTesto 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.49,
+      "width_cm": 1.49,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "TIMING",
+          "font": null,
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 9.12,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 5.72,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 6.45,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 7.22,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 7.97,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 131",
+      "type": "LINE (9)",
+      "left_cm": -0.97,
+      "top_cm": 2.71,
+      "width_cm": 5.1,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 150",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 4.88,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 151",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 10.13,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 152",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 11.18,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 154",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 14.17,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "CasellaDiTesto 201",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.27,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 1",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 10.25,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 2",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 7",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 24.36,
+      "top_cm": 13.3,
+      "width_cm": 0.96,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 148",
+      "type": "LINE (9)",
+      "left_cm": 4.59,
+      "top_cm": 2.71,
+      "width_cm": 28.84,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Gruppo 149",
+      "type": "GROUP (6)",
+      "left_cm": 8.85,
+      "top_cm": 2.37,
+      "width_cm": 22.28,
+      "height_cm": 15.19
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 14.12,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 3",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 17.83,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 4",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 21.61,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 5",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 25.32,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 6",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.8,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "Month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 7",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 154",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 14.94,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 154",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 15.72,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Rettangolo 1",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.0,
+      "top_cm": 4.3,
+      "width_cm": 2.67,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "STRATEGY",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo con angoli arrotondati 2",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 2.73,
+      "top_cm": 3.32,
+      "width_cm": 0.16,
+      "height_cm": 4.17,
+      "fill": "#F7C845",
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 9",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 4.1,
+      "top_cm": 5.97,
+      "width_cm": 1.89,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "GO",
+          "font": "Sora",
+          "size_pt": 7.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 12",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 5.84,
+      "top_cm": 4.25,
+      "width_cm": 6.89,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 15",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 4.13,
+      "top_cm": 3.59,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 3.0,
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 188",
+      "type": "LINE (9)",
+      "left_cm": 5.27,
+      "top_cm": 4.89,
+      "width_cm": 3.48,
+      "height_cm": 0.0,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Connettore 1 8",
+      "type": "LINE (9)",
+      "left_cm": 5.23,
+      "top_cm": 5.72,
+      "width_cm": 6.41,
+      "height_cm": 0.0,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Rettangolo 19",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 7.05,
+      "top_cm": 5.13,
+      "width_cm": 4.19,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 19",
+      "type": "LINE (9)",
+      "left_cm": 6.77,
+      "top_cm": 6.47,
+      "width_cm": 2.74,
+      "height_cm": 0.0,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Ovale 25",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 9.61,
+      "top_cm": 6.17,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 27",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 5.98,
+      "top_cm": 5.88,
+      "width_cm": 4.19,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 29",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 11.22,
+      "top_cm": 5.41,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 31",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 3.87,
+      "top_cm": 4.24,
+      "width_cm": 1.09,
+      "height_cm": 1.04,
+      "fill": "#FF0000",
+      "stroke": "#FF0000",
+      "stroke_width_pt": 3.0,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 32",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 3.7,
+      "top_cm": 4.35,
+      "width_cm": 1.41,
+      "height_cm": 0.94,
+      "text_runs": [
+        {
+          "text": "KICKOFF",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 33",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 4.79,
+      "top_cm": 3.57,
+      "width_cm": 2.54,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 134",
+      "type": "LINE (9)",
+      "left_cm": 6.78,
+      "top_cm": 7.26,
+      "width_cm": 4.24,
+      "height_cm": 0.0,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Rettangolo 35",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 6.24,
+      "top_cm": 6.6,
+      "width_cm": 2.9,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 36",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 11.65,
+      "top_cm": 5.11,
+      "width_cm": 1.91,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 47",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 13.27,
+      "top_cm": 5.41,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 48",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 13.7,
+      "top_cm": 5.11,
+      "width_cm": 2.54,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 53",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.51,
+      "top_cm": 9.21,
+      "width_cm": 2.31,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "DESIGN",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 33",
+      "type": "LINE (9)",
+      "left_cm": 3.58,
+      "top_cm": 8.84,
+      "width_cm": 26.85,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Rettangolo con angoli arrotondati 62",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 2.78,
+      "top_cm": 8.66,
+      "width_cm": 0.13,
+      "height_cm": 2.36,
+      "fill": "#2CFDAB",
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 68",
+      "type": "LINE (9)",
+      "left_cm": 3.58,
+      "top_cm": 10.29,
+      "width_cm": 26.85,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 69",
+      "type": "LINE (9)",
+      "left_cm": 3.58,
+      "top_cm": 11.04,
+      "width_cm": 26.85,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 73",
+      "type": "LINE (9)",
+      "left_cm": 12.18,
+      "top_cm": 9.12,
+      "width_cm": 3.27,
+      "height_cm": 0.0,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Ovale 144",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 15.75,
+      "top_cm": 9.85,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 156",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 15.45,
+      "top_cm": 9.23,
+      "width_cm": 6.85,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 158",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 11.86,
+      "top_cm": 8.39,
+      "width_cm": 4.85,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 134",
+      "type": "LINE (9)",
+      "left_cm": 5.21,
+      "top_cm": 7.99,
+      "width_cm": 5.84,
+      "height_cm": 0.0,
+      "stroke": "#F7C845",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Rettangolo 170",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 4.48,
+      "top_cm": 7.32,
+      "width_cm": 4.0,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 85",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 23.96,
+      "top_cm": 10.41,
+      "width_cm": 2.86,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 264",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 16.65,
+      "top_cm": 9.85,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 73",
+      "type": "LINE (9)",
+      "left_cm": 17.45,
+      "top_cm": 9.12,
+      "width_cm": 1.95,
+      "height_cm": 0.0,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Connettore 1 73",
+      "type": "LINE (9)",
+      "left_cm": 17.85,
+      "top_cm": 11.17,
+      "width_cm": 3.55,
+      "height_cm": 0.0,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "Rettangolo 269",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 17.65,
+      "top_cm": 10.53,
+      "width_cm": 7.07,
+      "height_cm": 0.6,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 270",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 21.93,
+      "top_cm": 10.88,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 272",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 23.22,
+      "top_cm": 10.91,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "fill": "#2CFDAB",
+      "stroke": "#2CFDAB",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 274",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.0,
+      "top_cm": 12.57,
+      "width_cm": 2.83,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "LIFE",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo con angoli arrotondati 275",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 2.81,
+      "top_cm": 12.55,
+      "width_cm": 0.13,
+      "height_cm": 3.6,
+      "fill": "#FF21FF",
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 154",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 13.12,
+      "width_cm": 29.23,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 73",
+      "type": "LINE (9)",
+      "left_cm": 24.33,
+      "top_cm": 13.09,
+      "width_cm": 4.35,
+      "height_cm": 0.0,
+      "stroke": "#FF21FF",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "CasellaDiTesto 202",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 31.73,
+      "top_cm": 1.91,
+      "width_cm": 1.39,
+      "height_cm": 0.56,
+      "text_runs": [
+        {
+          "text": "Month",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        },
+        {
+          "text": " 8",
+          "font": null,
+          "size_pt": 7.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 477",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 29.59,
+      "top_cm": 12.84,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "fill": "#FF21FF",
+      "stroke": "#FF21FF",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 478",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 31.56,
+      "top_cm": 13.9,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "fill": "#FF21FF",
+      "stroke": "#FF21FF",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 73",
+      "type": "LINE (9)",
+      "left_cm": 24.33,
+      "top_cm": 14.12,
+      "width_cm": 6.52,
+      "height_cm": 0.0,
+      "stroke": "#FF21FF",
+      "stroke_width_pt": 6.75
+    },
+    {
+      "name": "CasellaDiTesto 486",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 27.42,
+      "top_cm": 16.12,
+      "width_cm": 4.95,
+      "height_cm": 0.94,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 487",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 32.81,
+      "top_cm": 15.38,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "fill": "#FF21FF",
+      "stroke": "#FF21FF",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "CasellaDiTesto 488",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 30.84,
+      "top_cm": 12.87,
+      "width_cm": 1.64,
+      "height_cm": 0.94,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 489",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.86,
+      "top_cm": 11.7,
+      "width_cm": 1.64,
+      "height_cm": 0.94,
+      "text_runs": [
+        {
+          "text": "Text",
+          "font": "Sora",
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Ovale 490",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 14.93,
+      "top_cm": 9.85,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 491",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 17.51,
+      "top_cm": 9.85,
+      "width_cm": 0.6,
+      "height_cm": 0.6,
+      "stroke": "#02FEA8",
+      "stroke_width_pt": 2.0,
+      "text_runs": []
+    },
+    {
+      "name": "Connettore 1 27",
+      "type": "LINE (9)",
+      "left_cm": 4.55,
+      "top_cm": 17.15,
+      "width_cm": 27.07,
+      "height_cm": 0.0
+    },
+    {
+      "name": "CasellaDiTesto 6",
+      "type": "TEXT_BOX (17)",
+      "left_cm": -0.59,
+      "top_cm": 16.87,
+      "width_cm": 3.47,
+      "height_cm": 0.94,
+      "text_runs": [
+        {
+          "text": "Communication",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": false
+        },
+        {
+          "text": "/ Engagement",
+          "font": null,
+          "size_pt": 8.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 155",
+      "type": "LINE (9)",
+      "left_cm": 4.2,
+      "top_cm": 17.15,
+      "width_cm": 27.66,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Ovale 66",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 8.71,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 88",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 11.69,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 98",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 13.69,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 137",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 15.68,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 140",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 17.67,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 148",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 19.67,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 150",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 21.66,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 154",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 23.65,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 156",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 24.65,
+      "top_cm": 17.01,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 163",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 26.64,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 167",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 27.64,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 167",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 28.66,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 167",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 30.73,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 167",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 31.71,
+      "top_cm": 17.0,
+      "width_cm": 0.3,
+      "height_cm": 0.3,
+      "fill": "#02BFFD",
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo con angoli arrotondati 58",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 2.8,
+      "top_cm": 16.76,
+      "width_cm": 0.13,
+      "height_cm": 1.76,
+      "fill": "#02BFFD",
+      "text_runs": []
+    }
+  ]
+}

@@ -1,0 +1,459 @@
+{
+  "layout_name": "content-6-steps",
+  "source_slide": 22,
+  "pptx_layout": "2_BASE GRIGIO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 2.69,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "SECTION TITLE",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 10",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 0.53,
+      "width_cm": 2.08,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "PAGE TITLE",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Group 10",
+      "type": "GROUP (6)",
+      "left_cm": 21.86,
+      "top_cm": 17.66,
+      "width_cm": 6.84,
+      "height_cm": 0.97
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 1.73,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.48,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.13,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 7.35,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.1,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.13,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 11.62,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 12.85,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 11.6,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 11.62,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 17.25,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 18.47,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 17.22,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 17.25,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.78,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 24.01,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.76,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.78,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.32,
+      "top_cm": 9.78,
+      "width_cm": 5.56,
+      "height_cm": 3.23,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 46",
+      "type": "GROUP (6)",
+      "left_cm": 29.55,
+      "top_cm": 4.5,
+      "width_cm": 2.6,
+      "height_cm": 2.6
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.3,
+      "top_cm": 8.65,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "STEP 1",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto testo 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.32,
+      "top_cm": 14.4,
+      "width_cm": 5.05,
+      "height_cm": 0.87,
+      "text_runs": [
+        {
+          "text": "Time: XX XX",
+          "font": "Sora",
+          "size_pt": 16.0,
+          "bold": false
+        }
+      ]
+    }
+  ]
+}

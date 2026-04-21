@@ -1,0 +1,690 @@
+{
+  "layout_name": "method-diagram",
+  "source_slide": 32,
+  "pptx_layout": "BASE NERO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "Immagine 28",
+      "type": "PICTURE (13)",
+      "left_cm": 2.36,
+      "top_cm": -1.16,
+      "width_cm": 36.69,
+      "height_cm": 24.74
+    },
+    {
+      "name": "CasellaDiTesto 5",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 13.01,
+      "top_cm": 11.92,
+      "width_cm": 7.21,
+      "height_cm": 3.93,
+      "text_runs": [
+        {
+          "text": "DESIGN",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "We create contexts that enable experimentation and decision-making, co-designing solutions that can be prototyped immediately.",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 6",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 23.67,
+      "top_cm": 11.92,
+      "width_cm": 6.48,
+      "height_cm": 3.93,
+      "text_runs": [
+        {
+          "text": "LIFE",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "We",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "activate",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "movement",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "within",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " the ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "organisation",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "designing",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " engagement and ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "animating",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "change",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " in the ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "daily",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " routine of the service.",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 30",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 2.86,
+      "top_cm": 11.92,
+      "width_cm": 5.69,
+      "height_cm": 4.02,
+      "text_runs": [
+        {
+          "text": "STRATEGY",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false,
+          "color": "#FFFFFF"
+        },
+        {
+          "text": "Through",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "analysis",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "we",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "define",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "  the ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "direction",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " and ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "shape",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " the ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "meaning",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "that",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "guides",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " design and ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "operational",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "choices",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 1",
+      "type": "LINE (9)",
+      "left_cm": 6.05,
+      "top_cm": 1.15,
+      "width_cm": 27.3,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 2",
+      "type": "LINE (9)",
+      "left_cm": 0.51,
+      "top_cm": 1.15,
+      "width_cm": 5.1,
+      "height_cm": 0.0
+    },
+    {
+      "name": "Connettore 1 4",
+      "type": "LINE (9)",
+      "left_cm": 0.51,
+      "top_cm": 0.51,
+      "width_cm": 32.84,
+      "height_cm": 0.0
+    },
+    {
+      "name": "CasellaDiTesto 23",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 31.97,
+      "top_cm": 0.59,
+      "width_cm": 1.38,
+      "height_cm": 0.51,
+      "text_runs": [
+        {
+          "text": "logotel",
+          "font": "LOGOTYPE",
+          "size_pt": 12.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 24",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 20.75,
+      "top_cm": -1.68,
+      "width_cm": 0.51,
+      "height_cm": 1.03,
+      "text_runs": []
+    },
+    {
+      "name": "Segnaposto contenuto 2",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.6,
+      "top_cm": 4.28,
+      "width_cm": 13.75,
+      "height_cm": 9.48,
+      "text_runs": []
+    },
+    {
+      "name": "Gruppo 29",
+      "type": "GROUP (6)",
+      "left_cm": 4.61,
+      "top_cm": 8.87,
+      "width_cm": 1.99,
+      "height_cm": 2.07
+    },
+    {
+      "name": "Connettore diritto a freccia 31",
+      "type": "LINE (9)",
+      "left_cm": 10.69,
+      "top_cm": 9.88,
+      "width_cm": 0.95,
+      "height_cm": 0.0,
+      "stroke": "#3CFC99"
+    },
+    {
+      "name": "Ovale 1",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 24.26,
+      "top_cm": 8.75,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 2",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 25.68,
+      "top_cm": 9.38,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 3",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 27.18,
+      "top_cm": 10.01,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Connettore diritto a freccia 5",
+      "type": "LINE (9)",
+      "left_cm": 26.11,
+      "top_cm": 7.98,
+      "width_cm": 0.0,
+      "height_cm": 2.58,
+      "stroke": "#3CFC99"
+    },
+    {
+      "name": "Connettore diritto a freccia 6",
+      "type": "LINE (9)",
+      "left_cm": 29.03,
+      "top_cm": 9.34,
+      "width_cm": 0.0,
+      "height_cm": 2.58,
+      "stroke": "#3CFC99"
+    },
+    {
+      "name": "Connettore diritto a freccia 7",
+      "type": "LINE (9)",
+      "left_cm": 27.53,
+      "top_cm": 8.49,
+      "width_cm": 0.0,
+      "height_cm": 2.58,
+      "stroke": "#3CFC99"
+    },
+    {
+      "name": "Connettore diritto a freccia 13",
+      "type": "LINE (9)",
+      "left_cm": 22.64,
+      "top_cm": 9.88,
+      "width_cm": 0.95,
+      "height_cm": 0.0,
+      "stroke": "#3CFC99"
+    },
+    {
+      "name": "Ovale 55",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 13.56,
+      "top_cm": 8.63,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 56",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 14.27,
+      "top_cm": 9.5,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Ovale 57",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 15.41,
+      "top_cm": 10.19,
+      "width_cm": 3.7,
+      "height_cm": 1.24,
+      "stroke": "#3CFC99",
+      "text_runs": []
+    },
+    {
+      "name": "Segnaposto contenuto 2",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 16.93,
+      "top_cm": 3.02,
+      "width_cm": 13.22,
+      "height_cm": 2.55,
+      "text_runs": [
+        {
+          "text": "Our",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "method",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "is",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "called",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " Impact Design, ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "our",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "approach",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "is",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " People & Community ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "driven",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "We",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " design for and with people and communities, to generate ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "real",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " and ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "measurable",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " positive impacts.",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 1.72,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "METHOD",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Segnaposto numero diapositiva 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.73,
+      "top_cm": 0.51,
+      "width_cm": 1.65,
+      "height_cm": 1.01,
+      "text_runs": []
+    },
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.07,
+      "top_cm": 0.53,
+      "width_cm": 2.92,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "IMPACT DESIGN",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Titolo 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.54,
+      "top_cm": 2.54,
+      "width_cm": 13.43,
+      "height_cm": 2.27,
+      "text_runs": [
+        {
+          "text": "Logotel",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " Impact Design",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    }
+  ]
+}

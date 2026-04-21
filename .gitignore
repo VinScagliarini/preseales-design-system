@@ -1,0 +1,16 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+
+# Node (if consuming tailwind config locally)
+node_modules/
+package-lock.json
+
+# OneDrive conflict markers
+*conflict*
+~$*

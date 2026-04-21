@@ -1,0 +1,67 @@
+/* ============================================================
+   Logotel Presales Design System — Typography
+   Primary family: Sora (Google Fonts)
+   Brand wordmark:  LOGOTYPE (custom Logotel font — install separately)
+   ============================================================ */
+
+/* Import Sora from Google Fonts (fallback if font file not local) */
+@import url('https://fonts.googleapis.com/css2?family=Sora:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Font families */
+  --font-body:    'Sora', system-ui, -apple-system, sans-serif;
+  --font-display: 'Sora', 'Sora Light', sans-serif;
+  --font-brand:   'LOGOTYPE', 'Sora', sans-serif;
+
+  /* Font weights */
+  --fw-light:    300;
+  --fw-regular:  400;
+  --fw-bold:     700;
+
+  /* Font sizes (1pt = 1.333px) */
+  --fs-micro:    9.33px;   /* 7pt */
+  --fs-caption:  10.67px;  /* 8pt */
+  --fs-overline: 12px;     /* 9pt */
+  --fs-xs:       13.33px;  /* 10pt */
+  --fs-sm:       16px;     /* 12pt */
+  --fs-md:       18.67px;  /* 14pt */
+  --fs-lg:       21.33px;  /* 16pt */
+  --fs-xl:       26.67px;  /* 20pt */
+  --fs-2xl:      32px;     /* 24pt */
+  --fs-3xl:      45.33px;  /* 34pt */
+  --fs-4xl:      48px;     /* 36pt */
+  --fs-display:  53.33px;  /* 40pt */
+  --fs-hero:     93.33px;  /* 70pt */
+
+  /* Line heights */
+  --lh-tight:  1.1;
+  --lh-snug:   1.25;
+  --lh-normal: 1.45;
+  --lh-loose:  1.6;
+
+  /* Letter-spacing presets */
+  --tracking-wide: 0.02em;
+  --tracking-ultra:0.08em;
+}
+
+/* Body default */
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-md);
+  line-height: var(--lh-normal);
+  font-weight: var(--fw-regular);
+}
+
+/* Semantic classes — usage matches deck roles */
+.type-overline   { font-size: var(--fs-overline); font-weight: var(--fw-regular); letter-spacing: var(--tracking-ultra); text-transform: uppercase; }
+.type-caption    { font-size: var(--fs-caption);  font-weight: var(--fw-regular); }
+.type-body       { font-size: var(--fs-md);       font-weight: var(--fw-regular); line-height: var(--lh-normal); }
+.type-body-bold  { font-size: var(--fs-md);       font-weight: var(--fw-bold); }
+.type-subhead    { font-size: var(--fs-lg);       font-weight: var(--fw-bold); line-height: var(--lh-snug); }
+.type-feature    { font-size: var(--fs-xl);       font-weight: var(--fw-bold); line-height: var(--lh-snug); }
+.type-title      { font-size: var(--fs-2xl);      font-weight: var(--fw-regular); line-height: var(--lh-snug); }
+.type-page-title { font-size: var(--fs-3xl);      font-weight: var(--fw-bold); line-height: var(--lh-tight); }
+.type-display    { font-size: var(--fs-4xl);      font-weight: var(--fw-bold); line-height: var(--lh-tight); }
+.type-closing    { font-size: var(--fs-display);  font-weight: var(--fw-bold); line-height: var(--lh-tight); }
+.type-hero-num   { font-size: var(--fs-hero);     font-weight: var(--fw-bold); line-height: 1; }
+.type-brand      { font-family: var(--font-brand); font-weight: var(--fw-bold); }

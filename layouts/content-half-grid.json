@@ -1,0 +1,893 @@
+{
+  "layout_name": "content-half-grid",
+  "source_slide": 28,
+  "pptx_layout": "1_BASE HALF GRIGIO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "CasellaDiTesto 11",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.55,
+      "top_cm": 2.49,
+      "width_cm": 13.11,
+      "height_cm": 2.65,
+      "text_runs": [
+        {
+          "text": "Title",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 2.69,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "SECTION TITLE",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 10",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 0.53,
+      "width_cm": 2.08,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "PAGE TITLE",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.26,
+      "top_cm": 5.87,
+      "width_cm": 12.23,
+      "height_cm": 0.68,
+      "text_runs": [
+        {
+          "text": "TITLE",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Ovale 8",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.75,
+      "top_cm": 6.02,
+      "width_cm": 0.42,
+      "height_cm": 0.42,
+      "fill": "#FFC300",
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 25",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 1.03,
+      "top_cm": 16.89,
+      "width_cm": 16.26,
+      "height_cm": 1.54,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Gruppo 17",
+      "type": "GROUP (6)",
+      "left_cm": 1.22,
+      "top_cm": 6.7,
+      "width_cm": 2.58,
+      "height_cm": 0.6
+    },
+    {
+      "name": "CasellaDiTesto 38",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.06,
+      "top_cm": 7.42,
+      "width_cm": 12.59,
+      "height_cm": 1.11,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore dritto 43",
+      "type": "LINE (9)",
+      "left_cm": 0.45,
+      "top_cm": 15.92,
+      "width_cm": 15.45,
+      "height_cm": 0.0
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.26,
+      "top_cm": 9.38,
+      "width_cm": 12.23,
+      "height_cm": 0.68,
+      "text_runs": [
+        {
+          "text": "TITLE",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Ovale 8",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.75,
+      "top_cm": 9.52,
+      "width_cm": 0.42,
+      "height_cm": 0.42,
+      "fill": "#FFC300",
+      "text_runs": []
+    },
+    {
+      "name": "Gruppo 17",
+      "type": "GROUP (6)",
+      "left_cm": 1.22,
+      "top_cm": 10.21,
+      "width_cm": 2.58,
+      "height_cm": 0.6
+    },
+    {
+      "name": "CasellaDiTesto 38",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.06,
+      "top_cm": 10.92,
+      "width_cm": 12.59,
+      "height_cm": 1.11,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.26,
+      "top_cm": 12.88,
+      "width_cm": 12.23,
+      "height_cm": 0.68,
+      "text_runs": [
+        {
+          "text": "TITLE",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Ovale 8",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.75,
+      "top_cm": 13.03,
+      "width_cm": 0.42,
+      "height_cm": 0.42,
+      "fill": "#FFC300",
+      "text_runs": []
+    },
+    {
+      "name": "Gruppo 17",
+      "type": "GROUP (6)",
+      "left_cm": 1.22,
+      "top_cm": 13.72,
+      "width_cm": 2.58,
+      "height_cm": 0.6
+    },
+    {
+      "name": "CasellaDiTesto 38",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.06,
+      "top_cm": 14.43,
+      "width_cm": 12.59,
+      "height_cm": 1.11,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 1.26,
+      "top_cm": 16.18,
+      "width_cm": 12.23,
+      "height_cm": 0.68,
+      "text_runs": [
+        {
+          "text": "TITLE",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Immagine 11",
+      "type": "PICTURE (13)",
+      "left_cm": 17.93,
+      "top_cm": 3.32,
+      "width_cm": 9.08,
+      "height_cm": 5.7
+    },
+    {
+      "name": "Group 10",
+      "type": "GROUP (6)",
+      "left_cm": 3.92,
+      "top_cm": 6.72,
+      "width_cm": 6.93,
+      "height_cm": 0.51
+    },
+    {
+      "name": "Immagine 11",
+      "type": "PICTURE (13)",
+      "left_cm": 25.5,
+      "top_cm": 9.52,
+      "width_cm": 7.84,
+      "height_cm": 4.92
+    },
+    {
+      "name": "Immagine 11",
+      "type": "PICTURE (13)",
+      "left_cm": 17.93,
+      "top_cm": 9.52,
+      "width_cm": 7.06,
+      "height_cm": 9.11
+    },
+    {
+      "name": "Titolo 16",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 24.99,
+      "top_cm": 3.79,
+      "width_cm": 7.35,
+      "height_cm": 0.83,
+      "text_runs": [
+        {
+          "text": "Keywords / Numbers / Activity name",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Group 2",
+      "type": "GROUP (6)",
+      "left_cm": 25.62,
+      "top_cm": 15.03,
+      "width_cm": 6.1,
+      "height_cm": 1.65
+    },
+    {
+      "name": "Titolo 16",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 27.59,
+      "top_cm": 13.97,
+      "width_cm": 5.18,
+      "height_cm": 0.83,
+      "text_runs": [
+        {
+          "text": "Keywords",
+          "font": "Sora",
+          "size_pt": 10.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Group 7",
+      "type": "GROUP (6)",
+      "left_cm": 27.48,
+      "top_cm": 4.87,
+      "width_cm": 6.1,
+      "height_cm": 1.18
+    }
+  ]
+}

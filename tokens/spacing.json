@@ -1,0 +1,30 @@
+{
+  "$schema": "https://schemas.w3.org/design-tokens/",
+  "spacing": {
+    "$description": "Derived from recurring offsets in Presales template (slide canvas = 33.87 × 19.05 cm)",
+    "0": { "$value": "0", "$type": "dimension" },
+    "micro":  { "$value": "2mm",   "$type": "dimension", "$description": "inner padding tiny chips" },
+    "xs":     { "$value": "5mm",   "$type": "dimension", "$description": "tight header/divider gap" },
+    "sm":     { "$value": "10mm",  "$type": "dimension", "$description": "cell padding, inline gap" },
+    "md":     { "$value": "15mm",  "$type": "dimension", "$description": "block gap between sections" },
+    "lg":     { "$value": "25mm",  "$type": "dimension", "$description": "main content top offset" },
+    "xl":     { "$value": "50mm",  "$type": "dimension", "$description": "column gap hero layouts" }
+  },
+  "canvas": {
+    "width":  { "$value": "33.867cm", "$type": "dimension", "$description": "16:9 widescreen (1280 units)" },
+    "height": { "$value": "19.05cm",  "$type": "dimension", "$description": "720 units" },
+    "safe": {
+      "top":    { "$value": "5mm",    "$type": "dimension", "$description": "distance from top to first divider" },
+      "bottom": { "$value": "15mm",   "$type": "dimension", "$description": "footer/CTA zone height" },
+      "left":   { "$value": "5mm",    "$type": "dimension" },
+      "right":  { "$value": "5mm",    "$type": "dimension" }
+    },
+    "grid": {
+      "columns": { "$value": 12, "$type": "number" },
+      "gutter":  { "$value": "4mm", "$type": "dimension" }
+    },
+    "header-y":      { "$value": "5mm",   "$type": "dimension", "$description": "top breadcrumb row" },
+    "title-y":       { "$value": "25mm",  "$type": "dimension", "$description": "big page title baseline" },
+    "content-y":     { "$value": "65mm",  "$type": "dimension", "$description": "primary content starts here" }
+  }
+}

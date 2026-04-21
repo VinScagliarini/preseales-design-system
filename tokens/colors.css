@@ -1,0 +1,44 @@
+/* ============================================================
+   Logotel Presales Design System — Colors
+   Extracted from Presales_Template_ENG_2026.pptx (2026)
+   ============================================================ */
+
+:root {
+  /* ---------- ACCENTS (acid / neon palette) ------------------ */
+  --color-neon-green:    #2CFDAB; /* primary accent — 92 uses */
+  --color-cyan:          #3AE8E3;
+  --color-magenta:       #FF21FF;
+  --color-pink:          #FD2F8B;
+  --color-gold:          #FFC000;
+  --color-blue:          #02BFFD;
+  --color-green-alt:     #3CFC99;
+  --color-green-bright:  #02FF8F;
+  --color-green-line:    #02FEA8;
+  --color-yellow:        #F7C845;
+
+  /* ---------- NEUTRALS --------------------------------------- */
+  --color-black:         #242424; /* base dark surface */
+  --color-black-pure:    #00000F; /* deep background */
+  --color-navy:          #032341;
+  --color-white:         #FFFFFF;
+
+  /* ---------- SEMANTIC ROLES --------------------------------- */
+  --bg-dark:             var(--color-black-pure);
+  --bg-light:            var(--color-white);
+  --bg-surface:          var(--color-black);
+  --text-on-dark:        var(--color-white);
+  --text-on-light:       var(--color-black);
+  --accent-primary:      var(--color-neon-green);
+  --accent-secondary:    var(--color-cyan);
+  --danger:              #FF0000;
+}
+
+/* Utility color classes */
+.bg-dark  { background: var(--bg-dark); color: var(--text-on-dark); }
+.bg-light { background: var(--bg-light); color: var(--text-on-light); }
+.bg-surface { background: var(--bg-surface); color: var(--text-on-dark); }
+
+.text-accent   { color: var(--accent-primary); }
+.text-cyan     { color: var(--color-cyan); }
+.text-magenta  { color: var(--color-magenta); }
+.text-gold     { color: var(--color-gold); }

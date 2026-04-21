@@ -1,0 +1,32 @@
+{
+  "$schema": "https://schemas.w3.org/design-tokens/",
+  "color": {
+    "accent": {
+      "neon-green":    { "$value": "#2CFDAB", "$type": "color", "$description": "Primary accent — 92 uses across deck" },
+      "cyan":          { "$value": "#3AE8E3", "$type": "color", "$description": "Secondary accent, text highlights" },
+      "magenta":       { "$value": "#FF21FF", "$type": "color", "$description": "Tertiary accent, emphasis fills" },
+      "pink":          { "$value": "#FD2F8B", "$type": "color" },
+      "gold":          { "$value": "#FFC000", "$type": "color", "$description": "Warm accent for positives/awards" },
+      "blue":          { "$value": "#02BFFD", "$type": "color", "$description": "Cool accent, informational" },
+      "green-alt":     { "$value": "#3CFC99", "$type": "color" },
+      "green-bright":  { "$value": "#02FF8F", "$type": "color" },
+      "green-line":    { "$value": "#02FEA8", "$type": "color", "$description": "Line/stroke variant" },
+      "yellow":        { "$value": "#F7C845", "$type": "color" }
+    },
+    "neutral": {
+      "black":         { "$value": "#242424", "$type": "color", "$description": "Base text on light, cards on dark" },
+      "black-pure":    { "$value": "#00000F", "$type": "color", "$description": "Deep backgrounds" },
+      "navy":          { "$value": "#032341", "$type": "color", "$description": "Line variant, deep surface" },
+      "white":         { "$value": "#FFFFFF", "$type": "color" }
+    },
+    "semantic": {
+      "bg-dark":       { "$value": "{color.neutral.black-pure}", "$type": "color" },
+      "bg-light":      { "$value": "{color.neutral.white}", "$type": "color" },
+      "bg-surface":    { "$value": "{color.neutral.black}", "$type": "color" },
+      "text-on-dark":  { "$value": "{color.neutral.white}", "$type": "color" },
+      "text-on-light": { "$value": "{color.neutral.black}", "$type": "color" },
+      "accent-primary":{ "$value": "{color.accent.neon-green}", "$type": "color" },
+      "danger":        { "$value": "#FF0000", "$type": "color" }
+    }
+  }
+}

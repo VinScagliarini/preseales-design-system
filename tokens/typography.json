@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schemas.w3.org/design-tokens/",
+  "font": {
+    "family": {
+      "body":    { "$value": "Sora, system-ui, sans-serif", "$type": "fontFamily", "$description": "Primary typeface — 95% of text in deck" },
+      "display": { "$value": "Sora Light, Sora, sans-serif", "$type": "fontFamily", "$description": "Reserved for light-weight titles" },
+      "brand":   { "$value": "LOGOTYPE, Sora, sans-serif",   "$type": "fontFamily", "$description": "Custom Logotel wordmark font (used for 'logotel' and hero covers)" }
+    },
+    "weight": {
+      "regular":  { "$value": 400, "$type": "fontWeight" },
+      "light":    { "$value": 300, "$type": "fontWeight" },
+      "bold":     { "$value": 700, "$type": "fontWeight" }
+    },
+    "size": {
+      "micro":   { "$value": "7pt",    "$type": "dimension", "$description": "tiny labels/footnotes" },
+      "caption": { "$value": "8pt",    "$type": "dimension", "$description": "CLIENTI lists, footnotes" },
+      "overline":{ "$value": "9pt",    "$type": "dimension", "$description": "SECTION TITLE, PAGE TITLE header breadcrumbs" },
+      "xs":      { "$value": "10pt",   "$type": "dimension", "$description": "body small, captions" },
+      "sm":      { "$value": "12pt",   "$type": "dimension", "$description": "body compact" },
+      "md":      { "$value": "14pt",   "$type": "dimension", "$description": "body default — 478 uses" },
+      "lg":      { "$value": "16pt",   "$type": "dimension", "$description": "subheads, feature titles" },
+      "xl":      { "$value": "20pt",   "$type": "dimension", "$description": "intro paragraphs, subtitle" },
+      "2xl":     { "$value": "24pt",   "$type": "dimension", "$description": "section introductions" },
+      "3xl":     { "$value": "34pt",   "$type": "dimension", "$description": "page title on content slides" },
+      "4xl":     { "$value": "36pt",   "$type": "dimension", "$description": "big statements" },
+      "display": { "$value": "40pt",   "$type": "dimension", "$description": "closing titles" },
+      "hero":    { "$value": "70pt",   "$type": "dimension", "$description": "stat numbers on XX layout" }
+    },
+    "lineHeight": {
+      "tight":   { "$value": 1.1,  "$type": "number", "$description": "display / hero" },
+      "snug":    { "$value": 1.25, "$type": "number", "$description": "subheads" },
+      "normal":  { "$value": 1.45, "$type": "number", "$description": "body default" },
+      "loose":   { "$value": 1.6,  "$type": "number", "$description": "long captions" }
+    }
+  }
+}

@@ -1,0 +1,1441 @@
+{
+  "layout_name": "economics-table",
+  "source_slide": 44,
+  "pptx_layout": "BASE BIANCO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 2.4,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "ECONOMICS",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 132",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 3.75,
+      "width_cm": 4.8,
+      "height_cm": 1.41,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Phase",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 3",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.11,
+      "top_cm": 5.14,
+      "width_cm": 16.17,
+      "height_cm": 2.56,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 28",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.73,
+      "top_cm": 5.14,
+      "width_cm": 10.62,
+      "height_cm": 1.8,
+      "text_runs": [
+        {
+          "text": "Note, for ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "example",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "delta ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "varies",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "depending",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "complexity",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of the case, the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "definition",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of testing and monitoring timelines, and the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "implementation",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of tools.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Add",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on, etc.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 132",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 8.35,
+      "width_cm": 4.8,
+      "height_cm": 1.41,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Phase",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 132",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 12.49,
+      "width_cm": 4.8,
+      "height_cm": 1.41,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Ipsum",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": true
+        },
+        {
+          "text": "Phase",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 3",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.06,
+      "top_cm": 9.77,
+      "width_cm": 16.17,
+      "height_cm": 1.41,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 3",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.06,
+      "top_cm": 14.41,
+      "width_cm": 16.17,
+      "height_cm": 1.41,
+      "text_runs": [
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ". ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Lorem",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "ipsum",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " dolor ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "sit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "amet",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "consectetur",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "adipiscing",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "elit",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ", sed do ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "eiusmod",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "tempor",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "incididunt",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ut labore et dolore magna ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "aliqua",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": ".",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.75,
+      "top_cm": 9.78,
+      "width_cm": 10.23,
+      "height_cm": 1.8,
+      "text_runs": [
+        {
+          "text": "Note, for ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "example",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "delta ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "varies",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "depending",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "complexity",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of the case, the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "definition",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of testing and monitoring timelines, and the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "implementation",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of tools.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Add",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on, etc.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 11",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.75,
+      "top_cm": 14.42,
+      "width_cm": 10.23,
+      "height_cm": 1.8,
+      "text_runs": [
+        {
+          "text": "Note, for ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "example",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "delta ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "varies",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "depending",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "complexity",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of the case, the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "definition",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of testing and monitoring timelines, and the ",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "implementation",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " of tools.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": "Add",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        },
+        {
+          "text": " on, etc.",
+          "font": null,
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Group 10",
+      "type": "GROUP (6)",
+      "left_cm": 5.57,
+      "top_cm": 17.28,
+      "width_cm": 16.66,
+      "height_cm": 1.28
+    },
+    {
+      "name": "Gruppo 23",
+      "type": "GROUP (6)",
+      "left_cm": 6.06,
+      "top_cm": 4.62,
+      "width_cm": 16.17,
+      "height_cm": 9.31
+    },
+    {
+      "name": "Group 14",
+      "type": "GROUP (6)",
+      "left_cm": 22.75,
+      "top_cm": 3.6,
+      "width_cm": 2.24,
+      "height_cm": 1.09
+    },
+    {
+      "name": "Group 16",
+      "type": "GROUP (6)",
+      "left_cm": 22.75,
+      "top_cm": 8.21,
+      "width_cm": 2.24,
+      "height_cm": 1.09
+    },
+    {
+      "name": "Group 25",
+      "type": "GROUP (6)",
+      "left_cm": 22.75,
+      "top_cm": 12.86,
+      "width_cm": 2.24,
+      "height_cm": 1.09
+    }
+  ]
+}

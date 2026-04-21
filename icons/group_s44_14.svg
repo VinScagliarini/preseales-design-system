@@ -1,0 +1,8 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 84.58 41.22" width="85" height="41">
+  <rect x="-0.00" y="0.00" width="84.58477690288714" height="41.22194225721785" fill="#242424"/>
+  <rect x="-0.00" y="2.45" width="84.58477690288714" height="38.77501312335958" fill="none" stroke="none" stroke-width="0"/>
+  <text x="42.29" y="29.84" text-anchor="middle" fill="#000000" font-size="23.994" font-family="Sora, sans-serif">XXX  €</text>
+  <rect x="65.60" y="0.00" width="18.97679790026247" height="32.31254593175853" fill="none" stroke="none" stroke-width="0"/>
+  <text x="75.09" y="22.38" text-anchor="middle" fill="#000000" font-size="18.662" font-family="Sora, sans-serif">*</text>
+</svg>

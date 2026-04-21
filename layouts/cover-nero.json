@@ -1,0 +1,113 @@
+{
+  "layout_name": "cover-nero",
+  "source_slide": 1,
+  "pptx_layout": "NERO COVER",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "Immagine 3",
+      "type": "PICTURE (13)",
+      "left_cm": 0.0,
+      "top_cm": -0.0,
+      "width_cm": 33.87,
+      "height_cm": 19.05
+    },
+    {
+      "name": "Rettangolo 9",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 0.0,
+      "top_cm": 0.0,
+      "width_cm": 34.02,
+      "height_cm": 19.1,
+      "fill": "#000000",
+      "text_runs": []
+    },
+    {
+      "name": "Immagine 5",
+      "type": "PICTURE (13)",
+      "left_cm": 3.94,
+      "top_cm": 6.77,
+      "width_cm": 3.49,
+      "height_cm": 1.14
+    },
+    {
+      "name": "Segnaposto contenuto 3",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 11.37,
+      "top_cm": 6.39,
+      "width_cm": 17.72,
+      "height_cm": 1.88,
+      "text_runs": [
+        {
+          "text": "Project Name",
+          "font": "Sora",
+          "size_pt": 32.0,
+          "bold": true
+        },
+        {
+          "text": "Subtitle",
+          "font": "Sora",
+          "size_pt": 28.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 10",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 11.61,
+      "top_cm": 14.31,
+      "width_cm": 18.22,
+      "height_cm": 1.28,
+      "text_runs": [
+        {
+          "text": "Off.  XXX/2026",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        },
+        {
+          "text": "data",
+          "font": "Sora",
+          "size_pt": 12.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Rectangle 1",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 11.61,
+      "top_cm": 11.49,
+      "width_cm": 4.57,
+      "height_cm": 2.51,
+      "text_runs": [
+        {
+          "text": "client logo",
+          "font": "Sora",
+          "size_pt": null,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 2.05,
+      "width_cm": 23.71,
+      "height_cm": 1.11,
+      "text_runs": [
+        {
+          "text": "REMEMBER TO WORK ON A COPY OF THE DOCUMENT",
+          "font": "Sora Light",
+          "size_pt": 20.0,
+          "bold": true
+        }
+      ]
+    }
+  ]
+}

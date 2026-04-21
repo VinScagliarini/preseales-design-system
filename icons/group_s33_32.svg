@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 126.51 22.62" width="127" height="23">
+  <rect x="-0.00" y="-0.00" width="126.51086614173228" height="22.618792650918635" fill="#242424"/>
+  <rect x="-0.00" y="0.46" width="126.51086614173228" height="19.140682414698162" rx="3.445322834645669" fill="#FF21FF" stroke="none" stroke-width="0"/>
+  <rect x="5.68" y="-0.00" width="115.14698162729658" height="22.618792650918635" fill="none" stroke="none" stroke-width="0"/>
+  <text x="63.25" y="14.86" text-anchor="middle" fill="#FFFFFF" font-size="10.664" font-family="Sora, sans-serif">LOREM IPSUM</text>
+</svg>

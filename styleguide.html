@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Logotel Presales — Design System Styleguide</title>
+<link rel="stylesheet" href="tokens/colors.css">
+<link rel="stylesheet" href="tokens/typography.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html { scroll-behavior: smooth; }
+  body {
+    background: var(--bg-dark);
+    color: var(--text-on-dark);
+    font-family: var(--font-body);
+    font-size: var(--fs-md);
+    line-height: var(--lh-normal);
+    padding: 0;
+  }
+  header.site-header {
+    padding: 3rem 2rem 2rem;
+    border-bottom: 1px solid rgba(255,255,255,.1);
+  }
+  header.site-header h1 {
+    font-family: var(--font-brand);
+    font-size: var(--fs-display);
+    font-weight: 700;
+    color: var(--accent-primary);
+    margin-bottom: .5rem;
+  }
+  header.site-header p { max-width: 50rem; color: rgba(255,255,255,.6); }
+  nav.toc { position: sticky; top: 0; z-index: 10;
+            background: var(--bg-dark); padding: 1rem 2rem;
+            border-bottom: 1px solid rgba(255,255,255,.1); }
+  nav.toc a {
+    color: var(--text-on-dark); text-decoration: none;
+    margin-right: 1.5rem; font-size: var(--fs-caption);
+    text-transform: uppercase; letter-spacing: var(--tracking-ultra);
+    border-bottom: 1px solid transparent; padding-bottom: .2rem;
+  }
+  nav.toc a:hover { border-color: var(--accent-primary); color: var(--accent-primary); }
+
+  section.ds-section {
+    padding: 4rem 2rem;
+    border-bottom: 1px solid rgba(255,255,255,.08);
+  }
+  section.ds-section h2 {
+    font-size: var(--fs-3xl); font-weight: 700;
+    margin-bottom: 2rem;
+    display: flex; align-items: baseline; gap: 1rem;
+  }
+  section.ds-section h2::after {
+    content: ""; flex: 1; height: 1px; background: rgba(255,255,255,.12);
+  }
+  section.ds-section h3 {
+    font-size: var(--fs-xl); font-weight: 400;
+    margin: 2.5rem 0 1rem; color: rgba(255,255,255,.7);
+  }
+
+  /* ==== Colors ==== */
+  .color-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(180px, 1fr)); gap: 1rem; }
+  .swatch { border-radius: 12px; overflow: hidden; background: var(--bg-surface); }
+  .swatch .color { height: 120px; display: flex; align-items: flex-end; padding: .8rem; font-family: 'SFMono-Regular', Menlo, monospace; font-size: .75rem; }
+  .swatch .meta { padding: .8rem; font-size: var(--fs-caption); }
+  .swatch .meta strong { display: block; font-size: var(--fs-xs); margin-bottom: .2rem; }
+
+  /* ==== Typography ==== */
+  .type-scale > * { margin: 1rem 0; padding: .5rem 1rem; border-left: 2px solid rgba(255,255,255,.15); }
+  .type-scale .label { font-size: var(--fs-caption); color: rgba(255,255,255,.5); display: block; font-family: 'SFMono-Regular', monospace; }
+
+  /* ==== Components ==== */
+  .slide-preview {
+    aspect-ratio: 16 / 9;
+    background: var(--bg-dark);
+    border: 1px solid rgba(255,255,255,.1);
+    border-radius: 8px;
+    overflow: hidden;
+    position: relative;
+    margin: 1rem 0 2rem;
+    box-shadow: 0 4px 30px rgba(0,0,0,.4);
+  }
+  .slide-preview.light { background: var(--bg-light); color: var(--text-on-light); }
+
+  .cover-demo { display: grid; place-content: center; text-align: center; padding: 2rem; height: 100%; }
+  .cover-demo .brand-tag { position: absolute; top: 1rem; left: 1rem; font-family: var(--font-brand); font-size: var(--fs-lg); color: var(--accent-primary); }
+  .cover-demo h3 { font-size: clamp(1.5rem, 3vw, 2.5rem); font-weight: 700; line-height: var(--lh-snug); }
+  .cover-demo p { margin-top: .5rem; color: rgba(255,255,255,.6); }
+
+  .stats-demo { display: grid; grid-template-columns: 25% 1fr; gap: 0 1rem; padding: 4% 3%; height: 100%; }
+  .stats-demo .stat { display: contents; }
+  .stats-demo .num  { font-size: clamp(2rem, 5vw, 5rem); font-weight: 700; color: var(--accent-primary); line-height: 1; align-self: center; }
+  .stats-demo .desc { font-size: clamp(.8rem, 1.4vw, 1.2rem); font-weight: 700; align-self: center; }
+
+  .quad-demo { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1rem; padding: 8% 3% 3%; height: 100%; }
+  .quad-demo li { list-style: none; }
+  .quad-demo li h4 { font-size: clamp(.75rem, 1.3vw, 1rem); color: var(--accent-primary); margin-bottom: .5rem; }
+  .quad-demo li p  { font-size: clamp(.6rem, 1.1vw, .85rem); line-height: 1.45; color: rgba(255,255,255,.85); }
+
+  .num3-demo { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; padding: 3rem 2rem; }
+  .num3-demo .card { color: var(--accent-primary); }
+  .num3-demo .card .num { font-size: clamp(1rem, 2vw, 1.5rem); font-weight: 700; display: block; }
+  .num3-demo .card .ttl { font-size: clamp(.7rem, 1.2vw, .9rem); font-weight: 700; display: block; margin-top: .3rem; }
+  .num3-demo .card .body { color: rgba(255,255,255,.85); font-size: clamp(.65rem, 1.1vw, .8rem); margin-top: .5rem; line-height: 1.45; }
+
+  .demo-header { position: absolute; top: 1rem; left: 1rem; display: flex; gap: 2rem; font-size: var(--fs-caption); letter-spacing: var(--tracking-ultra); opacity: .7; }
+
+  /* ==== Asset gallery ==== */
+  .asset-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 1rem; }
+  .asset-card {
+    background: var(--bg-surface);
+    border-radius: 8px; overflow: hidden;
+    display: flex; flex-direction: column;
+  }
+  .asset-card .img {
+    aspect-ratio: 4 / 3; background: #000;
+    display: grid; place-items: center;
+    overflow: hidden;
+  }
+  .asset-card .img img,
+  .asset-card .img svg { max-width: 100%; max-height: 100%; object-fit: contain; }
+  .asset-card .label { padding: .5rem .7rem; font-size: var(--fs-micro); color: rgba(255,255,255,.6); font-family: monospace; }
+
+  /* ==== Token block ==== */
+  .token-row { display: grid; grid-template-columns: 160px 100px 1fr; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid rgba(255,255,255,.08); align-items: center; font-size: var(--fs-caption); }
+  .token-row .key { font-family: monospace; color: var(--accent-primary); }
+  .token-row .val { font-family: monospace; opacity: .7; }
+
+  code { background: rgba(255,255,255,.08); padding: .1em .4em; border-radius: 3px; font-size: .85em; }
+  pre  { background: rgba(0,0,0,.3); padding: 1rem; border-radius: 6px; overflow-x: auto; font-size: .8rem; }
+  a { color: var(--accent-primary); }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <h1>logotel · presales</h1>
+  <p class="type-overline">Design System Styleguide</p>
+  <p style="margin-top:1rem">Estratto da <code>Presales_Template_ENG_2026.pptx</code>. Palette acid-color, tipografia Sora, canvas 16:9.</p>
+</header>
+
+<nav class="toc">
+  <a href="#colors">Colors</a>
+  <a href="#typography">Typography</a>
+  <a href="#spacing">Spacing</a>
+  <a href="#components">Components</a>
+  <a href="#icons">Icons</a>
+  <a href="#images">Images</a>
+  <a href="#usage">Usage</a>
+</nav>
+
+<section id="colors" class="ds-section">
+  <h2>Colors</h2>
+
+  <h3>Accents · acid / neon palette</h3>
+  <div class="color-grid">
+    <div class="swatch"><div class="color" style="background:#2CFDAB;color:#000">#2CFDAB</div><div class="meta"><strong>neon-green</strong>primary accent — 92 uses</div></div>
+    <div class="swatch"><div class="color" style="background:#3AE8E3;color:#000">#3AE8E3</div><div class="meta"><strong>cyan</strong>text highlights</div></div>
+    <div class="swatch"><div class="color" style="background:#FF21FF;color:#fff">#FF21FF</div><div class="meta"><strong>magenta</strong>emphasis fills</div></div>
+    <div class="swatch"><div class="color" style="background:#FD2F8B;color:#fff">#FD2F8B</div><div class="meta"><strong>pink</strong></div></div>
+    <div class="swatch"><div class="color" style="background:#FFC000;color:#000">#FFC000</div><div class="meta"><strong>gold</strong>positives/awards</div></div>
+    <div class="swatch"><div class="color" style="background:#02BFFD;color:#000">#02BFFD</div><div class="meta"><strong>blue</strong>informational</div></div>
+    <div class="swatch"><div class="color" style="background:#3CFC99;color:#000">#3CFC99</div><div class="meta"><strong>green-alt</strong></div></div>
+    <div class="swatch"><div class="color" style="background:#02FF8F;color:#000">#02FF8F</div><div class="meta"><strong>green-bright</strong></div></div>
+    <div class="swatch"><div class="color" style="background:#F7C845;color:#000">#F7C845</div><div class="meta"><strong>yellow</strong></div></div>
+  </div>
+
+  <h3>Neutrals</h3>
+  <div class="color-grid">
+    <div class="swatch"><div class="color" style="background:#242424;color:#fff">#242424</div><div class="meta"><strong>black</strong>base dark surface</div></div>
+    <div class="swatch"><div class="color" style="background:#00000F;color:#fff">#00000F</div><div class="meta"><strong>black-pure</strong>deep bg</div></div>
+    <div class="swatch"><div class="color" style="background:#032341;color:#fff">#032341</div><div class="meta"><strong>navy</strong>line variant</div></div>
+    <div class="swatch"><div class="color" style="background:#FFFFFF;color:#000;border:1px solid #333">#FFFFFF</div><div class="meta"><strong>white</strong>light surface</div></div>
+  </div>
+
+  <h3>Semantic tokens</h3>
+  <div class="token-row"><span class="key">--bg-dark</span><span class="val">#00000F</span><span>Slide dark background</span></div>
+  <div class="token-row"><span class="key">--bg-light</span><span class="val">#FFFFFF</span><span>Slide light background</span></div>
+  <div class="token-row"><span class="key">--bg-surface</span><span class="val">#242424</span><span>Card / elevated surface on dark</span></div>
+  <div class="token-row"><span class="key">--accent-primary</span><span class="val">#2CFDAB</span><span>Primary accent (highlight, CTA)</span></div>
+  <div class="token-row"><span class="key">--text-on-dark</span><span class="val">#FFFFFF</span><span>Body text on dark</span></div>
+  <div class="token-row"><span class="key">--text-on-light</span><span class="val">#242424</span><span>Body text on light</span></div>
+</section>
+
+<section id="typography" class="ds-section">
+  <h2>Typography</h2>
+  <p>Primary: <strong>Sora</strong> (Google Fonts). Brand: <strong>LOGOTYPE</strong> (custom Logotel). Fallback system-ui.</p>
+
+  <div class="type-scale">
+    <div><span class="label">micro · 7pt</span><span style="font-size:var(--fs-micro)">Meta annotation or legal footnote</span></div>
+    <div><span class="label">caption · 8pt</span><span style="font-size:var(--fs-caption)">List labels, references, photo captions</span></div>
+    <div><span class="label">overline · 9pt · +tracking</span><span class="type-overline" style="display:inline">SECTION TITLE · PAGE TITLE</span></div>
+    <div><span class="label">xs · 10pt</span><span style="font-size:var(--fs-xs)">Secondary body or descriptive labels</span></div>
+    <div><span class="label">sm · 12pt</span><span style="font-size:var(--fs-sm)">Compact body / in-table text</span></div>
+    <div><span class="label">md · 14pt · default body</span><span style="font-size:var(--fs-md)">Paragraph text — the workhorse size (478 uses)</span></div>
+    <div><span class="label">lg · 16pt · subhead</span><span style="font-size:var(--fs-lg); font-weight:700">Feature titles, row leads</span></div>
+    <div><span class="label">xl · 20pt · intro</span><span style="font-size:var(--fs-xl); font-weight:700">Intro paragraph, hero subtitle</span></div>
+    <div><span class="label">2xl · 24pt</span><span style="font-size:var(--fs-2xl)">Section introductions</span></div>
+    <div><span class="label">3xl · 34pt · page title</span><span style="font-size:var(--fs-3xl); font-weight:700; line-height:1.1">Page Title / Project Questions</span></div>
+    <div><span class="label">4xl · 36pt · display</span><span style="font-size:var(--fs-4xl); font-weight:700; line-height:1.1">Big statement on content slide</span></div>
+    <div><span class="label">display · 40pt · closing</span><span style="font-size:var(--fs-display); font-weight:700; line-height:1.1; font-family:var(--font-brand)">Grazie, Merci, Gracias</span></div>
+    <div><span class="label">hero · 70pt · stat number</span><span style="font-size:var(--fs-hero); font-weight:700; color:var(--accent-primary); line-height:1">XX</span></div>
+  </div>
+</section>
+
+<section id="spacing" class="ds-section">
+  <h2>Spacing &amp; Canvas</h2>
+  <div class="token-row"><span class="key">canvas.width</span><span class="val">33.867 cm</span><span>16:9 widescreen (1280 × 720 px @96dpi)</span></div>
+  <div class="token-row"><span class="key">canvas.height</span><span class="val">19.05 cm</span><span>720 units</span></div>
+  <div class="token-row"><span class="key">--space-xs</span><span class="val">5 mm</span><span>Tight header/divider gap</span></div>
+  <div class="token-row"><span class="key">--space-sm</span><span class="val">10 mm</span><span>Cell padding</span></div>
+  <div class="token-row"><span class="key">--space-md</span><span class="val">15 mm</span><span>Block gap</span></div>
+  <div class="token-row"><span class="key">--space-lg</span><span class="val">25 mm</span><span>Main content top offset</span></div>
+  <div class="token-row"><span class="key">--space-xl</span><span class="val">50 mm</span><span>Column gap hero layouts</span></div>
+  <div class="token-row"><span class="key">grid.columns</span><span class="val">12</span><span>with 4 mm gutter</span></div>
+</section>
+
+<section id="components" class="ds-section">
+  <h2>Components</h2>
+
+  <h3>Cover Nero · project opener</h3>
+  <p>See: <a href="components/cover-nero.md">components/cover-nero.md</a> · <a href="layouts/cover-nero.json">layouts/cover-nero.json</a></p>
+  <div class="slide-preview">
+    <div class="cover-demo">
+      <div class="brand-tag">logotel</div>
+      <h3>Project Name<br>Subtitle</h3>
+      <p>Off. XXX/2026 · data</p>
+    </div>
+  </div>
+
+  <h3>Content · XX Stats (hero numbers)</h3>
+  <p>See: <a href="components/content-xx-stats.md">components/content-xx-stats.md</a></p>
+  <div class="slide-preview">
+    <div class="demo-header"><span>SECTION</span><span>PAGE TITLE</span></div>
+    <div class="stats-demo">
+      <div class="stat"><b class="num">70+</b><p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit…</p></div>
+      <div class="stat"><b class="num">3–7</b><p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit…</p></div>
+      <div class="stat"><b class="num">10×</b><p class="desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit…</p></div>
+    </div>
+  </div>
+
+  <h3>Content · 4-Quadrant</h3>
+  <p>See: <a href="components/content-4-quadrant.md">components/content-4-quadrant.md</a></p>
+  <div class="slide-preview">
+    <div class="demo-header"><span>SECTION</span><span>PAGE TITLE</span></div>
+    <ul class="quad-demo">
+      <li><h4>LOREM IPSUM</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></li>
+      <li><h4>LOREM IPSUM</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></li>
+      <li><h4>LOREM IPSUM</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></li>
+      <li><h4>LOREM IPSUM</h4><p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt.</p></li>
+    </ul>
+  </div>
+
+  <h3>Content · 3 Numbered</h3>
+  <p>See: <a href="components/content-3-numbered.md">components/content-3-numbered.md</a></p>
+  <div class="slide-preview">
+    <div class="demo-header"><span>SECTION</span><span>PAGE TITLE</span></div>
+    <div style="padding:3rem 2rem">
+      <h3 style="font-size:clamp(1rem,2.5vw,2rem); font-weight:700; margin-bottom:1rem">Page Title / Project Questions / Short page intro</h3>
+    </div>
+    <div class="num3-demo">
+      <div class="card"><span class="num">1</span><span class="ttl">LOREM IPSUM</span><p class="body">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="card"><span class="num">2</span><span class="ttl">LOREM IPSUM</span><p class="body">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+      <div class="card"><span class="num">3</span><span class="ttl">LOREM IPSUM</span><p class="body">Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p></div>
+    </div>
+  </div>
+
+  <h3>Closing · Grazie</h3>
+  <p>See: <a href="components/closing-thanks.md">components/closing-thanks.md</a></p>
+  <div class="slide-preview">
+    <div class="cover-demo" style="justify-content:space-between; padding: 40% 0 15%">
+      <h3 style="font-size:clamp(1.5rem, 3vw, 2.5rem)">Grazie, Merci, Gracias</h3>
+      <p style="font-family:var(--font-brand); font-size:var(--fs-xl); color:var(--accent-primary)">logotel</p>
+    </div>
+  </div>
+
+  <p style="margin-top:1rem; font-size:var(--fs-caption); opacity:.6">
+    Specs complete per ogni layout: <a href="components/">components/</a> · JSON con coordinate esatte: <a href="layouts/">layouts/</a>
+  </p>
+</section>
+
+<section id="icons" class="ds-section">
+  <h2>Icons · GROUP shapes → SVG</h2>
+  <p>57 SVG estratti da <code>p:grpSp</code> elements del template. Origine normalizzata a 0,0. Background <code>#242424</code> per preview.</p>
+  <div class="asset-grid" id="icon-gallery"></div>
+</section>
+
+<section id="images" class="ds-section">
+  <h2>Image assets</h2>
+
+  <h3>Logos</h3>
+  <div class="asset-grid" id="logo-gallery"></div>
+
+  <h3>Backgrounds &amp; Photos</h3>
+  <div class="asset-grid" id="image-gallery"></div>
+</section>
+
+<section id="usage" class="ds-section">
+  <h2>Usage</h2>
+
+  <h3>Web (CSS + Tailwind)</h3>
+  <pre><code>/* In your app */
+@import "/design-system/tokens/colors.css";
+@import "/design-system/tokens/typography.css";
+
+/* Tailwind preset */
+const logotelDS = require('./design-system/tokens/tailwind.config.js');
+module.exports = {
+  presets: [logotelDS],
+  content: ['./src/**/*.{html,js,jsx,ts,tsx}'],
+};</code></pre>
+
+  <h3>Figma tokens</h3>
+  <p>Import <code>tokens/colors.json</code>, <code>tokens/typography.json</code>, <code>tokens/spacing.json</code> via <a href="https://tokens.studio">Tokens Studio</a>. All three follow W3C Design Tokens spec.</p>
+
+  <h3>PowerPoint</h3>
+  <p>Start from <code>fonti/Presales_Template_ENG_2026.pptx</code> — layouts (NERO COVER, BASE NERO, BASE BIANCO, etc.) are already defined as Master layouts. Insert → Layout to pick one.</p>
+</section>
+
+<footer style="padding: 3rem 2rem; border-top: 1px solid rgba(255,255,255,.1); text-align:center; font-size: var(--fs-caption); opacity:.5">
+  Logotel Presales Design System · 2026<br>
+  Extracted from Presales_Template_ENG_2026.pptx
+</footer>
+
+<script>
+// Populate icon gallery
+const iconGallery = document.getElementById('icon-gallery');
+const iconFiles = [
+  'group_s02_02.svg','group_s15_07.svg','group_s15_09.svg','group_s16_05.svg','group_s16_07.svg',
+  'group_s17_04.svg','group_s17_06.svg','group_s18_05.svg','group_s19_05.svg','group_s20_03.svg',
+  'group_s21_03.svg','group_s22_04.svg','group_s22_07.svg','group_s22_10.svg','group_s22_13.svg',
+  'group_s22_16.svg','group_s22_19.svg','group_s23_02.svg','group_s23_05.svg','group_s24_03.svg'
+];
+for (const f of iconFiles) {
+  const a = document.createElement('div');
+  a.className = 'asset-card';
+  a.innerHTML = `<div class="img"><img src="icons/${f}" alt="${f}"></div><div class="label">${f}</div>`;
+  iconGallery.appendChild(a);
+}
+
+// Populate logo gallery
+const logoGallery = document.getElementById('logo-gallery');
+for (const f of ['logo_logotel.png','logo_client_placeholder.png']) {
+  const a = document.createElement('div');
+  a.className = 'asset-card';
+  a.style.background = '#fff';
+  a.innerHTML = `<div class="img" style="background:#fff"><img src="assets/logos/${f}" alt="${f}"></div><div class="label" style="background:#242424">${f}</div>`;
+  logoGallery.appendChild(a);
+}
+
+// Populate image gallery
+const imgGallery = document.getElementById('image-gallery');
+const imgs = [
+  'bg_cover_black.jpeg','bg_closing.jpeg','bg_team_cover.png',
+  'bg_section_divider_01.png','bg_section_divider_02.png','bg_section_divider_03.png',
+  'bg_section_divider_04.png','bg_section_divider_05.png',
+  'photo_scenario.png','photo_scenario_2.jpeg','photo_scenario_3.png','photo_scenario_4.png',
+  'photo_team_hero.png','photo_team_member.jpeg',
+  'graphic_method_01.png','graphic_method_02.png','graphic_section_01.png','graphic_index_decoration.png'
+];
+for (const f of imgs) {
+  const a = document.createElement('div');
+  a.className = 'asset-card';
+  a.innerHTML = `<div class="img"><img src="assets/images/${f}" alt="${f}"></div><div class="label">${f}</div>`;
+  imgGallery.appendChild(a);
+}
+</script>
+
+</body>
+</html>

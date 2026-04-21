@@ -1,0 +1,67 @@
+{
+  "layout_name": "section-divider",
+  "source_slide": 5,
+  "pptx_layout": "GRIGIO_COVER",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "Titolo 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.06,
+      "top_cm": 1.21,
+      "width_cm": 24.1,
+      "height_cm": 3.42,
+      "text_runs": [
+        {
+          "text": "Section",
+          "font": "Sora",
+          "size_pt": 34.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Titolo 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 1.51,
+      "width_cm": 2.76,
+      "height_cm": 2.63,
+      "text_runs": [
+        {
+          "text": "XX.",
+          "font": "Sora",
+          "size_pt": 24.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Picture 2",
+      "type": "PICTURE (13)",
+      "left_cm": 40.95,
+      "top_cm": -17.76,
+      "width_cm": 32.18,
+      "height_cm": 14.36
+    },
+    {
+      "name": "Immagine 9",
+      "type": "PICTURE (13)",
+      "left_cm": 40.74,
+      "top_cm": -2.49,
+      "width_cm": 32.6,
+      "height_cm": 13.18
+    },
+    {
+      "name": "Immagine 4",
+      "type": "PICTURE (13)",
+      "left_cm": 0.51,
+      "top_cm": 5.14,
+      "width_cm": 32.85,
+      "height_cm": 13.4
+    }
+  ]
+}

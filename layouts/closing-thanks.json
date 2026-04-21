@@ -1,0 +1,79 @@
+{
+  "layout_name": "closing-thanks",
+  "source_slide": 45,
+  "pptx_layout": "NERO COVER",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "Immagine 2",
+      "type": "PICTURE (13)",
+      "left_cm": 0.0,
+      "top_cm": 0.05,
+      "width_cm": 33.87,
+      "height_cm": 19.0
+    },
+    {
+      "name": "CasellaDiTesto 3",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 8.53,
+      "top_cm": -3.08,
+      "width_cm": 0.51,
+      "height_cm": 1.03,
+      "text_runs": []
+    },
+    {
+      "name": "CasellaDiTesto 4",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 8.53,
+      "top_cm": -3.08,
+      "width_cm": 0.51,
+      "height_cm": 1.03,
+      "text_runs": []
+    },
+    {
+      "name": "Rettangolo 5",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": -0.0,
+      "top_cm": 0.0,
+      "width_cm": 33.87,
+      "height_cm": 19.05,
+      "fill": "#00000F",
+      "text_runs": []
+    },
+    {
+      "name": "Titolo 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 7.08,
+      "top_cm": 8.52,
+      "width_cm": 19.7,
+      "height_cm": 2.02,
+      "text_runs": [
+        {
+          "text": "Grazie, Merci, Gracias ",
+          "font": "Sora",
+          "size_pt": 40.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 15.0,
+      "top_cm": 16.46,
+      "width_cm": 3.87,
+      "height_cm": 0.85,
+      "text_runs": [
+        {
+          "text": "logotel",
+          "font": "LOGOTYPE",
+          "size_pt": 20.0,
+          "bold": false
+        }
+      ]
+    }
+  ]
+}

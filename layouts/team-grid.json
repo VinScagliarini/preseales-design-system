@@ -1,0 +1,910 @@
+{
+  "layout_name": "team-grid",
+  "source_slide": 36,
+  "pptx_layout": "BASE BIANCO",
+  "canvas_cm": [
+    33.87,
+    19.05
+  ],
+  "shapes": [
+    {
+      "name": "Arco a tutto sesto 50",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 19.98,
+      "top_cm": 7.25,
+      "width_cm": 4.88,
+      "height_cm": 4.88,
+      "text_runs": []
+    },
+    {
+      "name": "Arco a tutto sesto 57",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 17.34,
+      "top_cm": 4.65,
+      "width_cm": 10.16,
+      "height_cm": 10.16,
+      "text_runs": []
+    },
+    {
+      "name": "Arco a tutto sesto 58",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 14.42,
+      "top_cm": 1.6,
+      "width_cm": 15.85,
+      "height_cm": 15.85,
+      "text_runs": []
+    },
+    {
+      "name": "Immagine 6",
+      "type": "PICTURE (13)",
+      "left_cm": 22.49,
+      "top_cm": 8.72,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 7",
+      "type": "PICTURE (13)",
+      "left_cm": 23.19,
+      "top_cm": 6.5,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 8",
+      "type": "PICTURE (13)",
+      "left_cm": 23.47,
+      "top_cm": 11.43,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 9",
+      "type": "PICTURE (13)",
+      "left_cm": 23.32,
+      "top_cm": 3.64,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 10",
+      "type": "PICTURE (13)",
+      "left_cm": 26.39,
+      "top_cm": 5.68,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 11",
+      "type": "PICTURE (13)",
+      "left_cm": 27.49,
+      "top_cm": 8.73,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 12",
+      "type": "PICTURE (13)",
+      "left_cm": 26.47,
+      "top_cm": 11.9,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 13",
+      "type": "PICTURE (13)",
+      "left_cm": 23.52,
+      "top_cm": 16.21,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "CasellaDiTesto 15",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.8,
+      "top_cm": 7.25,
+      "width_cm": 2.33,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "DESIGN",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#2CFDAC"
+        },
+        {
+          "text": "STRATEGY",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#2CFDAC"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 16",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 26.16,
+      "top_cm": 6.5,
+      "width_cm": 2.88,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "DIGITAL",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        },
+        {
+          "text": "INNOVATION",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        },
+        {
+          "text": "OFFICER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 18",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 23.75,
+      "top_cm": 3.51,
+      "width_cm": 2.3,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "SERVICE",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        },
+        {
+          "text": "DESIGNER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 19",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 27.2,
+      "top_cm": 9.5,
+      "width_cm": 3.33,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "PM SENIOR ",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        },
+        {
+          "text": "DESIGN LEAD",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 20",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 26.02,
+      "top_cm": 12.68,
+      "width_cm": 3.05,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "BEHAVIOURAL",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        },
+        {
+          "text": "DESIGNER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#3AE8E3"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 22",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 26.82,
+      "top_cm": 15.76,
+      "width_cm": 3.31,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "COPY CONTENT",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        },
+        {
+          "text": "WRITER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 23",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 29.12,
+      "top_cm": 12.81,
+      "width_cm": 3.03,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "FORMATORE",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        },
+        {
+          "text": "FACILITATORE",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 24",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 28.62,
+      "top_cm": 5.69,
+      "width_cm": 3.66,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "COMMUNICATION EXPERT",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 25",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 30.2,
+      "top_cm": 9.35,
+      "width_cm": 2.47,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "DIGITAL EXPERT",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 26",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 26.82,
+      "top_cm": 2.67,
+      "width_cm": 3.66,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "UX/UI",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        },
+        {
+          "text": "VISUAL DESIGNER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    },
+    {
+      "name": "Immagine 28",
+      "type": "PICTURE (13)",
+      "left_cm": 26.38,
+      "top_cm": 2.61,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 29",
+      "type": "PICTURE (13)",
+      "left_cm": 28.87,
+      "top_cm": 4.91,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 30",
+      "type": "PICTURE (13)",
+      "left_cm": 30.41,
+      "top_cm": 8.61,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 31",
+      "type": "PICTURE (13)",
+      "left_cm": 29.56,
+      "top_cm": 12.03,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 32",
+      "type": "PICTURE (13)",
+      "left_cm": 27.21,
+      "top_cm": 14.97,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Arco a tutto sesto 34",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 19.03,
+      "top_cm": 7.25,
+      "width_cm": 4.88,
+      "height_cm": 4.88,
+      "text_runs": []
+    },
+    {
+      "name": "Arco a tutto sesto 35",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 16.18,
+      "top_cm": 4.65,
+      "width_cm": 10.16,
+      "height_cm": 10.16,
+      "text_runs": []
+    },
+    {
+      "name": "Arco a tutto sesto 37",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": 13.55,
+      "top_cm": 1.6,
+      "width_cm": 15.85,
+      "height_cm": 15.85,
+      "text_runs": []
+    },
+    {
+      "name": "Immagine 38",
+      "type": "PICTURE (13)",
+      "left_cm": 19.51,
+      "top_cm": 9.73,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 39",
+      "type": "PICTURE (13)",
+      "left_cm": 20.56,
+      "top_cm": 7.84,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 40",
+      "type": "PICTURE (13)",
+      "left_cm": 20.22,
+      "top_cm": 9.24,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 41",
+      "type": "PICTURE (13)",
+      "left_cm": 16.99,
+      "top_cm": 1.95,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 42",
+      "type": "PICTURE (13)",
+      "left_cm": 13.26,
+      "top_cm": 6.77,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 43",
+      "type": "PICTURE (13)",
+      "left_cm": 13.51,
+      "top_cm": 11.84,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 44",
+      "type": "PICTURE (13)",
+      "left_cm": 16.39,
+      "top_cm": 15.71,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 45",
+      "type": "PICTURE (13)",
+      "left_cm": 16.84,
+      "top_cm": 5.81,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 46",
+      "type": "PICTURE (13)",
+      "left_cm": 15.61,
+      "top_cm": 9.0,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "CasellaDiTesto 47",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 16.02,
+      "top_cm": 10.78,
+      "width_cm": 4.81,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "NOME CLIENTE  ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true
+        },
+        {
+          "text": "Core team ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 51",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 16.23,
+      "top_cm": 14.02,
+      "width_cm": 4.69,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "NOME CLIENTE ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true
+        },
+        {
+          "text": "Extended team",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Immagine 52",
+      "type": "PICTURE (13)",
+      "left_cm": 21.75,
+      "top_cm": 9.19,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 53",
+      "type": "PICTURE (13)",
+      "left_cm": 22.55,
+      "top_cm": 9.59,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Immagine 54",
+      "type": "PICTURE (13)",
+      "left_cm": 23.35,
+      "top_cm": 9.19,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "CasellaDiTesto 56",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 24.51,
+      "top_cm": 9.9,
+      "width_cm": 2.86,
+      "height_cm": 1.05,
+      "text_runs": [
+        {
+          "text": "COMMUNITY",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#2CFDAC"
+        },
+        {
+          "text": "MANAAGER",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#2CFDAC"
+        }
+      ]
+    },
+    {
+      "name": "Rettangolo 49",
+      "type": "AUTO_SHAPE (1)",
+      "left_cm": -13.64,
+      "top_cm": -8.86,
+      "width_cm": 22.1,
+      "height_cm": 4.87,
+      "text_runs": [
+        {
+          "text": "Team di ",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        },
+        {
+          "text": "lavoro",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        },
+        {
+          "text": ": ",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        },
+        {
+          "text": "Il ",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        },
+        {
+          "text": "modello",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        },
+        {
+          "text": "collaborativo",
+          "font": "LOGOTYPE",
+          "size_pt": 36.0,
+          "bold": true
+        }
+      ]
+    },
+    {
+      "name": "Immagine 55",
+      "type": "PICTURE (13)",
+      "left_cm": 24.75,
+      "top_cm": 9.06,
+      "width_cm": 0.59,
+      "height_cm": 0.8
+    },
+    {
+      "name": "Segnaposto numero diapositiva 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.33,
+      "top_cm": 18.04,
+      "width_cm": 1.65,
+      "height_cm": 1.01,
+      "text_runs": []
+    },
+    {
+      "name": "CasellaDiTesto 9",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.51,
+      "top_cm": 0.53,
+      "width_cm": 1.17,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "TEAM",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 10",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 6.05,
+      "top_cm": 0.53,
+      "width_cm": 5.26,
+      "height_cm": 0.64,
+      "text_runs": [
+        {
+          "text": "A MULTIDISCIPLINARY SQUAD",
+          "font": "Sora",
+          "size_pt": 9.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Connettore 1 2",
+      "type": "LINE (9)",
+      "left_cm": 0.51,
+      "top_cm": 1.15,
+      "width_cm": 5.1,
+      "height_cm": 0.0
+    },
+    {
+      "name": "object 8",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.53,
+      "top_cm": 5.91,
+      "width_cm": 10.58,
+      "height_cm": 3.02,
+      "text_runs": [
+        {
+          "text": "Logotel",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "integrates",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "various",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " skills and ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "professional",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " expertise ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "within",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "its",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "organization",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " to ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "guarantee",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "its",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": " clients and projects a wide mix of ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": "languages",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        },
+        {
+          "text": ", models, and expertise. ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "Titolo 1",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 0.54,
+      "top_cm": 2.54,
+      "width_cm": 13.43,
+      "height_cm": 2.27,
+      "text_runs": [
+        {
+          "text": "How ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "will",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "we",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": " work? ",
+          "font": "Sora",
+          "size_pt": 20.0,
+          "bold": true
+        },
+        {
+          "text": "Collaborative model",
+          "font": "Sora",
+          "size_pt": 18.0,
+          "bold": false
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 47",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.05,
+      "top_cm": 10.78,
+      "width_cm": 4.81,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "LOGOTEL  ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "#FF21FF"
+        },
+        {
+          "text": "Core team ",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "#FF21FF"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 51",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 22.05,
+      "top_cm": 14.02,
+      "width_cm": 4.69,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "LOGOTEL",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "#FF21FF"
+        },
+        {
+          "text": "Extended team",
+          "font": "Sora",
+          "size_pt": 14.0,
+          "bold": true,
+          "color": "#FF21FF"
+        }
+      ]
+    },
+    {
+      "name": "CasellaDiTesto 22",
+      "type": "TEXT_BOX (17)",
+      "left_cm": 23.92,
+      "top_cm": 16.94,
+      "width_cm": 3.14,
+      "height_cm": 1.45,
+      "text_runs": [
+        {
+          "text": "CREATIVE DIRECTOR",
+          "font": "Sora",
+          "size_pt": 9.33,
+          "bold": true,
+          "color": "#FFC000"
+        }
+      ]
+    }
+  ]
+}
